@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <title>Карта на замърсяванията - Русе</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Карта на замърсяванията - Русе</h1>
+
+<div id="instructions">
+    <h3>Указания</h3>
+    <ul>
+        <li>Първо се отбелязва точката на замърсяване. Запазва се като чернова</li>
+        <li>Попълнете тип от падащото меню, описание и снимка (по избор).</li>
+        <li>Натиснете "Добави замърсяване". Вече точката е запазена.</li>
+        <li>Ако искате да премахнете точката - клик върху точката -> "Премахни".</li>
+        <li>За да получите информация за дадена точка - клик върху точката.</li>
+    </ul>
+    <button id="closeInstructions">Разбрах</button>
+</div>
+
+<div id="map"></div>
+
+<div id="form">
+    <label>Тип замърсяване:
+        <select id="pollutionType">
+            <option value="Препълнени контейнери, боклуци около коша">Препълнени контейнери, боклуци около коша</option>
+            <option value="Боклуци по река Дунав">Боклуци по река Дунав</option>
+            <option value="Боклуци натрупани на едно място, около площадки, блокове и др.">Боклуци натрупани на едно място, около площадки, блокове и др.</option>
+        </select>
+    </label>
+    <label>Описание:
+        <input type="text" id="description" placeholder="Кратко описание">
+    </label>
+    <label>Снимка:
+        <input type="file" id="imageInput" accept="image/*">
+    </label>
+    <button id="addPollutionBtn">Добави замърсяване</button>
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
